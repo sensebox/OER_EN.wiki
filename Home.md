@@ -3,7 +3,7 @@
 
 # Welcome to the senseBox:Wiki
 ___
-Here you can find all information aboutsenseBox:home, senseBox:edu and openSenseMap.
+Here you can find all information about senseBox:home, senseBox:edu and openSenseMap.
 
 
 1. [senseBox:edu](https://github.com/sensebox/oer_en/wiki/00a_Die_senseBox_edu)
