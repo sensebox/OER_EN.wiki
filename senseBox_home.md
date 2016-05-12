@@ -1,37 +1,40 @@
-senseBox Home -- Bauanleitung
+senseBox Home -- manual
 ===================
 
-> **Warnhinweise:**
+> **warning:**
 
-> - Durch elektrostatische Entladung können die Bauteile beschädigt oder sogar zerstört werden! Daher solltet ihr euch z.B. an einem Heizungsrohr entladen, bevor ihr mit dem Aufbau anfangt.
-> - Elektronische Bauteile und Leiterplatten können Chemikalien enthalten. Daher solltet ihr nach dem Aufbau oder Gebrauch euch die Hände waschen.
-> - Elektronik sollte umweltfreundlich entsorgt werden und bei Sammelstellen abgegeben werden.
+> - Electrostatic discharges may damage or destroy the electronic components! Before touching the components, please ground yourself by touching a radiator or similar.
+> - Circuit boards and other electronic components may contain toxic chemicals. Please wash your hands after the assembly of your senseBox.
+> - Please dispose the electronic components eco-friendly, if available at your local collection point for electrical waste.
 
 ---
-### Inhalt der SenseBox
-Bevor es los geht, solltet ihr unbedingt überprüfen, 0b alle Bauteile vorhanden sind. Unterhalb findet ihr dazu eine Inventarliste.
+### Contents of your senseBox
+Before starting out, you should check wether your box contains all required components. See below for a complete inventory list.
 
-![Content](https://github.com/sensebox/OER/wiki/images_home/01_contents.png)
+![Content](https://github.com/sensebox/OER_EN/wiki/images_home/01_contents.png)
 
-**A. Basisstation bestehend aus drei Platinen:**
+**A. Main board consisting of 3 circuit boards:**
 
-- Zu unterst der Mikrocontroller Wattuino Uno, der die angeschlossenen Sensoren ausließt und die Messungen ins Internet überträgt
-- Das W5500 Ethernet Shield in der Mitte ist eine Netzwerkkarte und wird für die Internetverbindung benötigt
-- Ganz oben in grün ist unser SenseBox Shield, an dem die Sensoren angeschlossen werden
+The three boards are stacked on top of each other:
+- **bottom:** Microcontroller `Wattuino Uno R3`, contains the main computing and IO unit.
+- **mid:** Ethernet Shield `W5500`, provides the board with an ethernet connection.
+- **top:** custom `senseBox Shield`, provides an real time clock (`RV-8523-C3 RTC`), microSD-slot, and connectors for the sensors.
 
-**B. Grundausstattung mit vier Sensoren:**
- 
-- Kombiniertes Thermo- und Hygrometer HDC1008 – Temperatur in Grad Celsius (°C) und relative Luftfeuchte in Prozent (%)
-- Barometer BMP280 – Luftdruck in Pascal (pa)
-- Luxmeter TSL45315 – Beleuchtungsstärke des sichtbaren Lichts in Lux (lx)
-- UV-Lichtsensor VEML6070 – Intensität der ultravioletten Strahlung in Mikrowatt pro Quadratzentimeter (μW/cm2)
+**B. Basic configuration with 4 sensors:**
 
-**C. Anschlusskabel für Sensoren und USB-Verbindung**
- 
-- 1x USB-Kabel für den Anschluss des Mikrocontrollers an den Computer
-- 1x langes Verbindungskabel für Thermometer bzw. Hygrometer
-- 3x kurzes Verbindungskabel für Barometer, Luxmeter und UV-Lichtsensor
+- `HDC1008` -- thermometer and hygrometer, measuring temperature (°C) and relative air humidity (%)
+- `BMP280` -- barometer, measuring air pressure (Pascal)
+- `TSL45315` -- luxmeter, measuring intensity of the visible light spectrum (Lux)
+- `VEML6070` -- UV-light sensor, measuring intensity of UV-light radiation (μW/cm²)
 
-**D. Netzteil für den Stomanschluss**
+**C. Connection cables for sensors & USB**
 
-weiter gehts [hier] (https://github.com/sensebox/oer/wiki/sensebox_home_aufbau)
+- 1x USB Type B cable: for the connection between the Wattuino and your computer
+- 3x short connection cable: for three of the sensors
+- 1x long connection cable: for flexible positioning of the `HDC1008`
+
+**D. Powersupply**
+
+---
+
+read on [here](https://github.com/sensebox/OER_EN/wiki/sensebox_home_assembly)!
