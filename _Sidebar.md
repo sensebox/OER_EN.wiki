@@ -1,4 +1,4 @@
-<img src="https://github.com/sensebox/OER_en/blob/master/senseBox_edu/images/sensebox_logo_raute.png" width="70"/> 
+<img src="https://github.com/sensebox/OER/blob/master/senseBox_edu/images/sensebox_logo_raute.png" width="70"/> 
 
 
 ####[senseBox:edu](https://github.com/sensebox/oer_en/wiki/00a_Die_senseBox_edu) 
