@@ -1,13 +1,26 @@
-### 1. Zusammenbau der SenseBox
-Hier wird in nur wenigen Schritten eure Messstation zusammengebaut.
-####1.1 Sensoren Anschließen
-In Fach B der SenseBox befinden sich die vier kleinen Platinen mit den Sensoren. Die eigentlichen Sensoren sind nur wenige Millimeter groß und befinden sich auf der Oberseite der Platinen. Um einer Beschädigung vorzubeugen, solltet ihr die kleinen Sensoren nicht berühren, sondern die Platinen am Rand anfassen. Der Anschluss der Sensoren ist denkbar einfach: Benutzt die Verbindungskabel, um die Sensoren mit den mittleren Steckplätzen auf der Basisstation zu verbinden. Welchen Anschluss ihr dabei nutzt spielt keine Rolle.
-![Connection](https://github.com/sensebox/OER/wiki/images_home/02_connection.png)
+### 1. Assembly of your senseBox
+Learn how to assemble your measuring station in few steps.
 
-Das Netzteil braucht ihr erst später, um die Station draußen aufzubauen.
+#### 1.1 Connect the sensors
+In slot B of your senseBox case you will find four small circuit boards; these are the sensors.
+The actual sensors are only a few millimeters big, and are placed on the topside of the board.
+To prevent damage to the board, avoid touching the sensitive sensors but grab the board on its sides.
 
+Connecting the sensors is quite simple: Just use the connection cables to connect the sensors to the board.
+The order of the sensors does not matter.
 
-#### 1.3 Zusätzliches Zubehör
+![Connection](https://github.com/sensebox/OER_EN/wiki/images_home/02_connection.png)
+
+The senseBox may be powered via USB or the power supply, so you only need to connect the power supply after loading the software onto the senseBox.
+
+#### 1.3 Additional accessories
+To set up your senseBox outdoors, you need additional components, which are not included with your box;
+a long ethernet cable and a case.
+The case has to meet some requirements to ensure a minimal impact on the measurements. It has to have...
+
+- a transparent top cover, without a filtering effect (G-UVT plexiglass normally does the job). This ensures proper light measurements
+- a white color / material, so it reflects most of the longwave radiation, allowing proper temperature measurements.
+
 Um die SenseBox draußen aufzubauen, braucht ihr noch ein ausreichend langes Netzwerkkabel, sowie ein Gehäuse. Bei dem Gehäuse müsst ihr darauf achten, dass es einen transparenten Deckel ohne Filterwirkung hat, damit sinnvolle Lichtmessungen gemacht werden können. Zusätzliche Kosten für ein Gehäuse belaufen sich 20 bis 30 Euro. Der Einbau der SenseBox in ein Gehäuse wird nicht in dieser Anleitung thematisiert, zusätzliche Tutorials dafür findet ihr aber auf unserer Homepage.
 
 ---
@@ -31,7 +44,7 @@ Arduino ist ein Open Source Projekt und wird durch Spenden mit finanziert. Daher
 Legt auf eurer Festplatte einen neuen Ordner an und entpackt darin die Zip-Datei.
 
 ####2.2 Arduino Erweiterungen installieren
-Um die Sensoren und die Netzwerkkarte nutzen zu können, müssen noch ein paar Erweiterungen installiert werden. Ladet auf der folgenden Seite die Erweiterungen herunter 
+Um die Sensoren und die Netzwerkkarte nutzen zu können, müssen noch ein paar Erweiterungen installiert werden. Ladet auf der folgenden Seite die Erweiterungen herunter
 
 [Downloads](https://github.com/sensebox/oer/wiki/Downloads)
 
@@ -63,7 +76,7 @@ Weiter geht’s mit den folgenden Schritten:
  - Arduino Anwendung starten
  - Unter Werkzeuge → Board das Arduino Uno auswählen
  - Unter Werkzeuge → COM-Port den entsprechenden Anschluss wählen
- 
+
 Falls bei Schritt 3 mehrere Auswahlmöglichkeiten angezeigt werden, müsst ihr zuerst den richtigen COM-Port im Geräte Manager raus suchen. Dazu findet ihr eine ausführliche Beschreibung im Anhang. Ladet nun das Programm, um die Sensoren zu testen und übertragt es auf die Messstation:
 
  - In der Menüleiste Datei → Beispiele → SenseBox → _01_sensor_test auswählen
