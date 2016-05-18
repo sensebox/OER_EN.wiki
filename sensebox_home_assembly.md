@@ -18,17 +18,22 @@ To set up your senseBox outdoors, you need additional components, which are not 
 a long ethernet cable and a case.
 The case has to meet some requirements to ensure a minimal impact on the measurements. It has to have...
 
-- a transparent top cover, without a filtering effect (G-UVT plexiglass normally does the job). This ensures proper light measurements
-- a white color / material, so it reflects most of the longwave radiation, allowing proper temperature measurements.
+- a transparent top cover, without a filtering effect (G-UVT plexiglass normally does the job). This ensures proper light measurements.
+- a white colored material, so it reflects most of the longwave radiation, allowing proper temperature measurements.
+- some holes for proper airflow (while keeping it rainwater-proof).
 
-Um die SenseBox draußen aufzubauen, braucht ihr noch ein ausreichend langes Netzwerkkabel, sowie ein Gehäuse. Bei dem Gehäuse müsst ihr darauf achten, dass es einen transparenten Deckel ohne Filterwirkung hat, damit sinnvolle Lichtmessungen gemacht werden können. Zusätzliche Kosten für ein Gehäuse belaufen sich 20 bis 30 Euro. Der Einbau der SenseBox in ein Gehäuse wird nicht in dieser Anleitung thematisiert, zusätzliche Tutorials dafür findet ihr aber auf unserer Homepage.
+The material cost for such a case total at around 20 - 30 €. Building instructions are not contained in this tutorial, you may get creative yourself!  On our homepage you will find additional tutorials to get you started.
 
 ---
 
-###2. Vorbereitung
-Bevor die SenseBox aktiviert werden kann müsst ihr Treiber, sowie eine Software auf eurem Computer installieren. Außerdem ist es vor Inbetriebnahme der SenseBox ratsam, einen Testlauf durchzuführen, um zu überprüfen, ob die Sensoren korrekt funktionieren und die Kommunikation mit dem Internet reibungslos läuft. Wir erläutern hier die Installation für Windows 7.
+### 2. Preparation
 
-Falls etwas bei dem Testlauf schief geht, meldet euch am besten bei unserem Support. Kontaktdaten und Ansprechpartner findet ihr im Anhang.
+Before activating your senseBox, installation of drivers and additional software on your computer is required.
+Also a test run is recommended to verify the correct operation of sensors and internet connection (see below).
+
+The setup guide here is written for Windows 7, but other operating systems like Linux and OSX are supported as well, and are set up similarly.
+
+If something goes wrong, just contact our support team (contact details are at the end of this guide).
 
 ####2.1 Arduino Software installieren
 Das Mainboard der SenseBox ist eine modifizierte Version des Arduino Uno Mikrocontrollers. Um ein Programm auf das Board zu laden, braucht ihr die integrierte Entwicklungsumgebung von Arduino, kurz Arduino IDE. So ladet ihr die neuste Version als Zip-Datein von der Arduino Homepage herunter:
