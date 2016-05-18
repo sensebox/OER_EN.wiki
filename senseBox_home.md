@@ -3,21 +3,21 @@ senseBox Home -- manual
 
 > **warning:**
 
-> - Electrostatic discharges may damage or destroy the electronic components! Before touching the components, please ground yourself by touching a radiator or similar.
+> - Electrostatic discharges may damage or destroy the electronic components. Before touching the components, please ground yourself by touching a radiator or similar.
 > - Circuit boards and other electronic components may contain toxic chemicals. Please wash your hands after the assembly of your senseBox.
 > - Please dispose the electronic components eco-friendly, if available at your local collection point for electrical waste.
 
 ---
 ### Contents of your senseBox
-Before starting out, you should check wether your box contains all required components. See below for a complete inventory list.
+Before starting out, you should check whether your box contains all components. See below for a complete inventory list.
 
 ![Content](https://github.com/sensebox/OER_EN/wiki/images_home/01_contents.png)
 
 **A. Main board consisting of 3 circuit boards:**
 
 The three boards are stacked on top of each other:
-- **bottom:** Microcontroller `Wattuino Uno R3`, contains the main computing and IO unit.
-- **mid:** Ethernet Shield `W5500`, provides the board with an ethernet connection.
+- **bottom:** microcontroller `Wattuino Uno R3`, contains the main computing and IO unit.
+- **mid:** ethernet shield `W5500`, provides the board with an ethernet connection.
 - **top:** custom `senseBox Shield`, provides an real time clock (`RV-8523-C3 RTC`), microSD-slot, and connectors for the sensors.
 
 **B. Basic configuration with 4 sensors:**
